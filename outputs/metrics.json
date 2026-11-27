@@ -1,0 +1,11 @@
+{
+  "accuracy": 0.657500935278713,
+  "macro_f1": 0.5053244243423226,
+  "best_params": {
+    "rf__n_estimators": "200",
+    "rf__min_samples_split": "5",
+    "rf__min_samples_leaf": "4",
+    "rf__max_features": "0.3",
+    "rf__max_depth": "30"
+  }
+}
